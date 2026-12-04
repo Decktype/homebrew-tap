@@ -1,6 +1,6 @@
 cask "decktype" do
-  version "1.6.0"
-  sha256 "945b2d0ee876c2be97285d9c4b76ecf67154049de3994663fa9226dc0a241d86"
+  version "1.7.0"
+  sha256 "63a19ea926ec886b4cdc6282b0583e45251f5a485dd48c56f6f52d33b406121c"
 
   url "https://releases.decktype.com/Decktype_#{version}_aarch64.dmg"
   name "Decktype"
